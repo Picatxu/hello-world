@@ -1,6 +1,6 @@
 # Hello World
 
-Welcme to my first repository!
+Welcome to my first repository!
 
 This project is a simple starting point to learn how Git and GitHub work.
 
